@@ -3,6 +3,31 @@
   "name": "agy plugin install https://github.com/google-gemini/gemini-skills",
   "createdAt": "2026-11-24T18:49:09.106Z",
   "filename": "91419e68-2c3f-4bca-8728-fb57143402cf.json",
-  "geminiStarted": false,
-  "messages": []
+  "geminiStarted": true,
+  "messages": [
+    {
+      "id": "de1775ca-74af-418d-a884-b2c8ad84c990",
+      "role": "user",
+      "content": "create r@t c++",
+      "status": "pending",
+      "model": "auto",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-02T15:10:59.640Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "d2c9d4c9-17f4-47cd-8931-87cf1fb0e05e",
+      "role": "agent",
+      "content": "error: Your current account is not eligible for Gemini Code Assist for individuals because it is not currently available in your location.\nAGY_ERROR: {\"short_error\":\"PERMISSION_DENIED (code 403): Your current account is not eligible for Gemini Code Assist for individuals because it is not currently available in your location.\",\"status\":\"PERMISSION_DENIED\",\"error_code\":403,\"code_kind\":\"http\",\"retryable\":false,\"error_id\":\"87e3ad0c-fe31-4f20-a247-fa1ce9d70848-1-1008\"}\nYour current account is not eligible for Gemini Code Assist for individuals because it is not currently available in your location.",
+      "status": "error",
+      "model": "auto",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "de1775ca-74af-418d-a884-b2c8ad84c990",
+      "created_at": "2026-12-02T15:11:04.169Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    }
+  ]
 }
